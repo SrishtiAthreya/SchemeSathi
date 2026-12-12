@@ -1,0 +1,67 @@
+{
+  "_note": "DEVELOPMENT SAMPLE. Simplified paraphrase written for testing the pipeline, not the official text. Replace with the official guidelines PDF from pmkisan.gov.in (see ingestion/ingest_pdf.py) before showing answers to real users.",
+  "scheme": {
+    "code": "PM_KISAN",
+    "nameEn": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+    "nameHi": "प्रधानमंत्री किसान सम्मान निधि (पीएम-किसान)",
+    "nameMr": "प्रधानमंत्री किसान सन्मान निधी (पीएम-किसान)",
+    "summaryEn": "Income support of ₹6,000 per year to landholding farmer families, paid in three instalments of ₹2,000 by direct benefit transfer.",
+    "ministry": "Ministry of Agriculture & Farmers Welfare",
+    "category": "AGRICULTURE",
+    "state": null,
+    "officialUrl": "https://pmkisan.gov.in",
+    "allowedOccupations": ["FARMER"],
+    "requiresVerification": true,
+    "verificationNote": "Land records and the exclusion list are verified by the state government."
+  },
+  "document": {
+    "documentKey": "sample-pm-kisan-guidelines",
+    "title": "PM-KISAN Guidelines (development sample)",
+    "language": "en",
+    "sourceUrl": "https://pmkisan.gov.in"
+  },
+  "clauses": [
+    {
+      "clauseId": "1",
+      "heading": "Objective",
+      "page": 1,
+      "text": "The scheme provides income support to all landholding farmer families in the country to supplement their financial needs for procuring inputs related to agriculture and allied activities as well as domestic needs."
+    },
+    {
+      "clauseId": "2",
+      "heading": "Definition of farmer family",
+      "page": 1,
+      "text": "A landholding farmer family is defined as a family comprising husband, wife and minor children who own cultivable land as per the land records of the concerned State or Union Territory."
+    },
+    {
+      "clauseId": "3",
+      "heading": "Benefit",
+      "page": 2,
+      "text": "An amount of ₹6,000 per year is released to each eligible farmer family. The amount is paid in three equal instalments of ₹2,000 every four months. The money is transferred directly into the bank accounts of the beneficiaries through Direct Benefit Transfer (DBT)."
+    },
+    {
+      "clauseId": "4",
+      "heading": "Exclusion criteria",
+      "page": 2,
+      "text": "The following categories of beneficiaries of higher economic status are not eligible: (i) all institutional landholders; (ii) farmer families in which one or more members hold or held a constitutional post; (iii) former and present Ministers, Members of Parliament, Members of State Legislative Assemblies or Councils, Mayors of Municipal Corporations and Chairpersons of District Panchayats; (iv) serving or retired officers and employees of Central or State Government ministries, offices, departments and their field units, Central or State PSEs and autonomous institutions, as well as regular employees of local bodies, excluding Multi Tasking Staff, Class IV and Group D employees; (v) retired pensioners whose monthly pension is ₹10,000 or more, excluding Multi Tasking Staff, Class IV and Group D employees; (vi) persons who paid income tax in the last assessment year; (vii) professionals such as doctors, engineers, lawyers, chartered accountants and architects registered with professional bodies and practising their profession."
+    },
+    {
+      "clauseId": "5",
+      "heading": "Registration",
+      "page": 3,
+      "text": "Farmers can register through the PM-KISAN portal using the Farmers Corner, through Common Service Centres (CSCs), or through the revenue officer or nodal officer nominated by the State Government. Aadhaar is mandatory for receiving the benefit."
+    },
+    {
+      "clauseId": "6",
+      "heading": "e-KYC",
+      "page": 3,
+      "text": "e-KYC is mandatory for PM-KISAN registered farmers. OTP-based e-KYC is available on the PM-KISAN portal, and biometric-based e-KYC can be done at the nearest Common Service Centre. Instalments may be withheld until e-KYC is completed."
+    },
+    {
+      "clauseId": "7",
+      "heading": "Grievances",
+      "page": 4,
+      "text": "Farmers can check their beneficiary status on the PM-KISAN portal using their registration number or Aadhaar-linked mobile number. Grievances can be raised through the helpdesk on the portal or with the district-level grievance officer."
+    }
+  ]
+}

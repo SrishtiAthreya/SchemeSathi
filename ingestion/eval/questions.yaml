@@ -1,0 +1,41 @@
+# expect_scheme: the scheme code that should appear in the citations.
+# Leave it out for questions the knowledge base can NOT answer (the assistant should refuse).
+
+- question: How much money does a farmer get under PM-KISAN?
+  language: en
+  expect_scheme: PM_KISAN
+- question: Can an income tax payer get PM-KISAN benefits?
+  language: en
+  expect_scheme: PM_KISAN
+- question: पीएम किसान में पैसा कितनी किस्तों में मिलता है?
+  language: hi
+  expect_scheme: PM_KISAN
+- question: पीएम किसान योजना के लिए ई-केवाईसी जरूरी है क्या?
+  language: hi
+  expect_scheme: PM_KISAN
+
+- question: What is the health cover amount under Ayushman Bharat?
+  language: en
+  expect_scheme: AB_PMJAY
+- question: क्या आयुष्मान भारत में पहले से मौजूद बीमारी कवर होती है?
+  language: hi
+  expect_scheme: AB_PMJAY
+- question: My father is 72, can he get an Ayushman card?
+  language: en
+  expect_scheme: AB_PMJAY
+
+- question: लाडकी बहीण योजनेसाठी वयोमर्यादा काय आहे?
+  language: mr
+  expect_scheme: MH_LADKI_BAHIN
+- question: माझ्या कुटुंबाकडे चारचाकी गाडी आहे, मला लाडकी बहीण योजनेचा लाभ मिळेल का?
+  language: mr
+  expect_scheme: MH_LADKI_BAHIN
+- question: How much is paid every month under Majhi Ladki Bahin?
+  language: en
+  expect_scheme: MH_LADKI_BAHIN
+
+# Not in the knowledge base -> expect a polite "not found"
+- question: What is the interest rate on Sukanya Samriddhi Yojana?
+  language: en
+- question: अटल पेंशन योजना में कितनी पेंशन मिलती है?
+  language: hi

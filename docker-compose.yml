@@ -1,0 +1,22 @@
+# PostgreSQL 16 with the pgvector extension pre-installed.
+#   docker compose up -d
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: schemesathi-db
+    environment:
+      POSTGRES_DB: schemesathi
+      POSTGRES_USER: schemesathi
+      POSTGRES_PASSWORD: schemesathi
+    ports:
+      - "5434:5432"   # host port 5434 (5432/5433 used by other local projects)
+    volumes:
+      - schemesathi-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U schemesathi -d schemesathi"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  schemesathi-pgdata:

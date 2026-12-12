@@ -1,0 +1,22 @@
+# Manifest for ingest_pdf.py. Pair it with the official guidelines PDF downloaded from the
+# scheme's portal, e.g.:
+#   python ingest_pdf.py --manifest manifests/pm_kisan.yaml --pdf pdfs/pm_kisan_guidelines.pdf
+scheme:
+  code: PM_KISAN
+  nameEn: Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)
+  nameHi: प्रधानमंत्री किसान सम्मान निधि (पीएम-किसान)
+  nameMr: प्रधानमंत्री किसान सन्मान निधी (पीएम-किसान)
+  summaryEn: Income support of ₹6,000 per year to landholding farmer families, paid in three instalments.
+  ministry: Ministry of Agriculture & Farmers Welfare
+  category: AGRICULTURE
+  state: null
+  officialUrl: https://pmkisan.gov.in
+  allowedOccupations: [FARMER]
+  requiresVerification: true
+  verificationNote: Land records and exclusion criteria are verified by the state government.
+
+document:
+  documentKey: pm-kisan-operational-guidelines
+  title: PM-KISAN Operational Guidelines
+  language: en
+  sourceUrl: https://pmkisan.gov.in

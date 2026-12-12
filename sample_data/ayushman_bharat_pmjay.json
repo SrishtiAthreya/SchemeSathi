@@ -1,0 +1,72 @@
+{
+  "_note": "DEVELOPMENT SAMPLE. Simplified paraphrase written for testing the pipeline, not the official text. Replace with official documents from nha.gov.in / pmjay.gov.in before showing answers to real users.",
+  "scheme": {
+    "code": "AB_PMJAY",
+    "nameEn": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY)",
+    "nameHi": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (एबी पीएम-जेएवाई)",
+    "nameMr": "आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (एबी पीएम-जेएवाय)",
+    "summaryEn": "Cashless health cover of up to ₹5 lakh per family per year for hospitalisation at empanelled hospitals.",
+    "ministry": "Ministry of Health & Family Welfare (National Health Authority)",
+    "category": "HEALTH",
+    "state": null,
+    "officialUrl": "https://pmjay.gov.in",
+    "requiresVerification": true,
+    "verificationNote": "Eligibility is checked against the SECC 2011 database and state lists; use 'Am I Eligible' on the official portal or visit an empanelled hospital's Arogya Mitra."
+  },
+  "document": {
+    "documentKey": "sample-ab-pmjay-overview",
+    "title": "AB PM-JAY Scheme Overview (development sample)",
+    "language": "en",
+    "sourceUrl": "https://pmjay.gov.in"
+  },
+  "clauses": [
+    {
+      "clauseId": "1",
+      "heading": "Coverage amount",
+      "page": 1,
+      "text": "The scheme provides health cover of up to ₹5 lakh per family per year for secondary and tertiary care hospitalisation. The cover is on a family floater basis, which means the full amount can be used by one or all members of the family."
+    },
+    {
+      "clauseId": "2",
+      "heading": "Family size and age",
+      "page": 1,
+      "text": "There is no cap on family size or on the age of members under the scheme."
+    },
+    {
+      "clauseId": "3",
+      "heading": "Eligibility",
+      "page": 2,
+      "text": "Eligible families are identified using the deprivation and occupational criteria of the Socio-Economic Caste Census (SECC) 2011 for rural and urban areas respectively, along with families covered under earlier national health insurance programmes and lists added by States."
+    },
+    {
+      "clauseId": "3.1",
+      "heading": "Senior citizens aged 70 and above",
+      "page": 2,
+      "text": "All senior citizens aged 70 years and above are eligible for the scheme irrespective of their income. They receive a separate Ayushman card. Senior citizens whose family is already covered get an additional top-up cover of up to ₹5 lakh per year that is only for them."
+    },
+    {
+      "clauseId": "4",
+      "heading": "Pre-existing diseases",
+      "page": 2,
+      "text": "All pre-existing conditions are covered from the first day of the policy."
+    },
+    {
+      "clauseId": "5",
+      "heading": "What is covered",
+      "page": 3,
+      "text": "The benefit covers medical examination, treatment and consultation, medicines and consumables, diagnostic and laboratory investigations, accommodation, food services, and complications arising during treatment. Expenses of up to 3 days before hospitalisation and up to 15 days after hospitalisation, such as diagnostics and medicines, are also covered."
+    },
+    {
+      "clauseId": "6",
+      "heading": "Cashless treatment",
+      "page": 3,
+      "text": "Treatment is cashless and paperless at empanelled public and private hospitals across India. Beneficiaries can use the benefit in any empanelled hospital in the country. An Arogya Mitra at the hospital helps beneficiaries with identification and admission."
+    },
+    {
+      "clauseId": "7",
+      "heading": "How to check eligibility and get a card",
+      "page": 4,
+      "text": "Citizens can check whether they are eligible on the official PM-JAY portal or the Ayushman app using their mobile number, or by visiting an empanelled hospital or a Common Service Centre. The Ayushman card is created after Aadhaar-based e-KYC."
+    }
+  ]
+}

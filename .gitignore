@@ -1,0 +1,33 @@
+# --- Personal study notes (not committed) ---
+README_RAG.md
+
+# --- Secrets ---
+.env
+*.env.local
+
+# --- Java / Maven / IntelliJ ---
+target/
+.idea/
+*.iml
+*.iws
+out/
+.mvn/wrapper/maven-wrapper.jar
+
+# --- Node / Vite ---
+node_modules/
+dist/
+*.log
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# --- Source PDFs you download for ingestion (keep the repo small) ---
+ingestion/pdfs/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,64 @@
+{
+  "_note": "DEVELOPMENT SAMPLE (Marathi). Simplified paraphrase written for testing multilingual retrieval, not the official Government Resolution (GR). Replace with the official GR from the Women & Child Development Department, Maharashtra, before showing answers to real users.",
+  "scheme": {
+    "code": "MH_LADKI_BAHIN",
+    "nameEn": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+    "nameHi": "मुख्यमंत्री माझी लाडकी बहीण योजना (महाराष्ट्र)",
+    "nameMr": "मुख्यमंत्री माझी लाडकी बहीण योजना",
+    "summaryEn": "₹1,500 per month to eligible women aged 21 to 65 in Maharashtra whose annual family income is up to ₹2.5 lakh.",
+    "ministry": "Women & Child Development Department, Government of Maharashtra",
+    "category": "WOMEN",
+    "state": "MAHARASHTRA",
+    "officialUrl": "https://ladakibahin.maharashtra.gov.in",
+    "minAge": 21,
+    "maxAge": 65,
+    "maxAnnualIncome": 250000,
+    "allowedGenders": ["FEMALE"],
+    "allowedStates": ["MAHARASHTRA"],
+    "requiresVerification": false
+  },
+  "document": {
+    "documentKey": "sample-mh-ladki-bahin-gr-mr",
+    "title": "माझी लाडकी बहीण योजना – शासन निर्णय (विकास नमुना)",
+    "language": "mr",
+    "sourceUrl": "https://ladakibahin.maharashtra.gov.in"
+  },
+  "clauses": [
+    {
+      "clauseId": "1",
+      "heading": "योजनेचा उद्देश",
+      "page": 1,
+      "text": "राज्यातील महिलांना आर्थिकदृष्ट्या स्वावलंबी करणे, त्यांचे आरोग्य व पोषण सुधारणे आणि कुटुंबातील निर्णय प्रक्रियेत त्यांची भूमिका बळकट करणे हा या योजनेचा उद्देश आहे."
+    },
+    {
+      "clauseId": "2",
+      "heading": "लाभाचे स्वरूप",
+      "page": 1,
+      "text": "पात्र महिलांना दरमहा ₹1,500 इतकी रक्कम थेट लाभ हस्तांतरणाद्वारे (DBT) त्यांच्या आधार संलग्न बँक खात्यात जमा केली जाईल."
+    },
+    {
+      "clauseId": "3",
+      "heading": "पात्रता",
+      "page": 2,
+      "text": "लाभार्थी महिला महाराष्ट्र राज्याची रहिवासी असावी. तिचे वय 21 ते 65 वर्षे दरम्यान असावे. विवाहित, विधवा, घटस्फोटित, परित्यक्ता व निराधार महिला तसेच कुटुंबातील एक अविवाहित महिला पात्र आहे. कुटुंबाचे वार्षिक उत्पन्न ₹2.50 लाखांपेक्षा जास्त नसावे. लाभार्थीचे स्वतःचे आधार संलग्न बँक खाते असावे."
+    },
+    {
+      "clauseId": "4",
+      "heading": "अपात्रता",
+      "page": 2,
+      "text": "खालील महिला अपात्र असतील: (अ) ज्यांच्या कुटुंबाचे एकत्रित वार्षिक उत्पन्न ₹2.50 लाखांपेक्षा जास्त आहे; (ब) ज्यांच्या कुटुंबातील सदस्य आयकरदाता आहे; (क) ज्यांच्या कुटुंबातील सदस्य शासकीय विभाग, उपक्रम किंवा मंडळात नियमित कर्मचारी आहे किंवा निवृत्तीनंतर निवृत्तिवेतन घेत आहे; (ड) ज्या महिला इतर शासकीय योजनेतून दरमहा ₹1,500 किंवा त्याहून अधिक आर्थिक लाभ घेत आहेत; (इ) ज्यांच्या कुटुंबातील सदस्य विद्यमान किंवा माजी खासदार किंवा आमदार आहे; (ई) ज्यांच्या कुटुंबातील सदस्याच्या नावावर चारचाकी वाहन (ट्रॅक्टर वगळून) नोंदणीकृत आहे."
+    },
+    {
+      "clauseId": "5",
+      "heading": "आवश्यक कागदपत्रे",
+      "page": 3,
+      "text": "अर्जासोबत आधार कार्ड, महाराष्ट्र रहिवासी असल्याचा पुरावा (अधिवास प्रमाणपत्र, रेशन कार्ड किंवा जन्म दाखला), उत्पन्नाचा दाखला (पिवळे किंवा केशरी रेशन कार्ड असल्यास त्यातून सूट), बँक खात्याचा तपशील, पासपोर्ट आकाराचा फोटो आणि योजनेच्या अटी पाळण्याचे हमीपत्र आवश्यक आहे."
+    },
+    {
+      "clauseId": "6",
+      "heading": "अर्ज करण्याची पद्धत",
+      "page": 3,
+      "text": "अर्ज योजनेच्या अधिकृत संकेतस्थळावर, मोबाईल ॲपद्वारे किंवा अंगणवाडी सेविका, सेतू सुविधा केंद्र आणि ग्रामपंचायत यांच्या मदतीने ऑफलाइन भरता येईल. अर्ज भरण्यासाठी कोणतेही शुल्क आकारले जाणार नाही."
+    }
+  ]
+}
